@@ -1,0 +1,24 @@
+Tab. 1. Oceny z przedmiotu "Sztuczna inteligencja".
+Nazwisko | Punkty | Ocena
+Kowalski | 20.0 | 5.0
+Kowalska | 18.0 | 5.0
+Nowak | 15.0 | 4.0
+Wiśniewska | 12.5 | 3.5
+
+Tab. 2. Skład załogi i personelu misji NASA Odyssey 9 (Incydent Jowisz 2011).
+Imię_i_nazwisko | Funkcja | Status_po_incydencie
+Case D Baker | Dowódca (kapitan) | Ocalały (ewakuacja kapsułą ratunkową)
+Forrest Tucker Waldron | Pilot | Zmarły
+Mateo O Algo | Specjalista misji | Zmarły (ciała nie odnaleziono w 2016 r.)
+Joseph J Bartolozzi | Oficer naukowy | Zmarły
+Darren Watkins Junior | Inżynier pokładowy | Zmarły
+Nicholas Stewart | Dyrektor lotu (CAPCOM) | Personel naziemny (Ziemia)
+
+Tab. 3. Kluczowe daty, obiekty i parametry Incydentu Jowisz 2011.
+Element | Kategoria | Szczegóły
+Odyssey 9 | Misja NASA | 23.03.2011 – 29.08.2011, start z Przylądka Canaveral
+Atlas V 451 | Statek / rakieta | Napęd plazmowy, zmiażdżony przez grawitację Jowisza
+Kallisto | Księżyc Jowisza | Miejsce lądowania po 72 godzinach lotu przez anomalię
+KIES (KEYS) | Pozaziemskie istoty | Czaszka w kształcie klucza, naśladowanie głosu, duplikacja ofiar
+G.U.B.7 | Sonda | Próby synchronizacji uszkodziły ziemskie radioteleskopy
+Misja ratunkowa 2016 | Ekspedycja NASA | Odzyskanie czarnej skrzynki, odtajnienie pod koniec listopada 2026
