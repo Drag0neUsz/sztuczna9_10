@@ -12,7 +12,7 @@ PLIKI = [
     ("wiedza_1.txt", "baza_rag_1.txt"),
     ("wiedza_2.txt", "baza_rag_2.txt"),
 ]
-ZDANIA_NA_FRAGMENT = 2
+ZDANIA_NA_FRAGMENT = 1
 DEVICE = "cuda"
 
 
