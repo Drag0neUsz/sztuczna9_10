@@ -12,12 +12,11 @@ PLIKI = [
     ("wiedza_1.txt", "baza_rag_1.txt"),
     ("wiedza_2.txt", "baza_rag_2.txt"),
 ]
-ZDANIA_NA_FRAGMENT = 1
 DEVICE = "cuda"
 
 
 # b) wykorzysta zdefiniowaną przez Państwa funkcję i podzieli pobrany tekst na fragmenty (ang. chunks) zawierające pełne zdania,
-def podziel_na_fragmenty(tekst: str, zdania_na_fragment: int = 2) -> list[str]:
+def podziel_na_fragmenty(tekst: str) -> list[str]:
     bloki = re.split(r"\n\s*\n", tekst.strip())
     fragmenty: list[str] = []
 
@@ -39,14 +38,11 @@ def podziel_na_fragmenty(tekst: str, zdania_na_fragment: int = 2) -> list[str]:
             if z.strip()
         ]
 
-        for i in range(0, len(zdania), zdania_na_fragment):
-            fragmenty.append(" ".join(zdania[i : i + zdania_na_fragment]))
+        fragmenty.extend(zdania)
 
     return fragmenty
 
 
-
-# c) załaduje model do wektoryzacji fragmentów tekstu,
 tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
 print("<< Tokenizer gotowy")
 
@@ -59,7 +55,7 @@ for plik_wiedzy, plik_bazy in PLIKI:
     tekst_wiedzy = Path(plik_wiedzy).read_text(encoding="utf-8")
     print(f"<< Wczytano {plik_wiedzy} ({len(tekst_wiedzy)} znaków)")
 
-    fragmenty = podziel_na_fragmenty(tekst_wiedzy, zdania_na_fragment=ZDANIA_NA_FRAGMENT)
+    fragmenty = podziel_na_fragmenty(tekst_wiedzy)
     print(f"<< Liczba fragmentów ({plik_wiedzy}): {len(fragmenty)}")
     for indeks, fragment in enumerate(fragmenty):
         print(f"[{indeks}] {fragment}")

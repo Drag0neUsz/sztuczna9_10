@@ -21,10 +21,7 @@ def wyznacz_podobienstwa_rag(
     wektor_zapytania: torch.Tensor,
     rekordy_rag: list[dict],
 ) -> list[tuple[dict, float]]:
-    """
-    Wyznacza podobieństwo cosinusowe wektora zapytania do każdego wpisu w bazie RAG
-    i zwraca listę par (rekord, podobieństwo) posortowaną malejąco.
-    """
+
     wyniki: list[tuple[dict, float]] = []
 
     for rekord in rekordy_rag:
